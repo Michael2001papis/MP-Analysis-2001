@@ -1,0 +1,6 @@
+interface:
+  display_name: "MP Analysis 2001"
+  short_description: "מחקר פיננסי מקיף מטיקר אחד, בעברית"
+  default_prompt: "NVDA"
+policy:
+  allow_implicit_invocation: true

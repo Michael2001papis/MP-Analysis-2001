@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "dvnka2@gmail.com",
+    "name": "Michael Papismedov"
+  },
+  "description": "MP Analysis 2001 — Advanced Financial Research & Market Intelligence. Ticker-triggered financial research in Hebrew, including ownership, corporate equity investments, shareholders, and verified source-based analysis.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "category": "Finance",
+        "defaultPrompt": [
+          "NVDA",
+          "BTCUSD",
+          "EURUSD"
+        ],
+        "developerName": "Michael Papismedov",
+        "displayName": "MP Analysis 2001",
+        "longDescription": "MP Analysis 2001 | Advanced Financial Research & Market Intelligence\nResearch. Analyze. Verify. Deliver.\nCreator: Michael Papismedov. Default language: Hebrew.\n\nהזנת טיקר מפעילה מחקר מקיף בעברית: נתוני שוק, פונדמנטלי, תמחור, ניתוח טכני וגרפים לפי הנתונים הזמינים, חדשות, אנליסטים, תרחישים וסיכונים. בדוחות על חברות נכללים עד חמש השקעות הוניות בחברות ציבוריות, עד חמישה בעלי מניות מאומתים, מפת אחזקות, חשיפות ומתאמים. מוצגים מקורות, תאריכי דיווח ומגבלות. התוסף משתמש בכלי החיפוש ובמקורות הנתונים הזמינים בשיחה ואינו כולל הזנת נתוני מסחר עצמאית.",
+        "shortDescription": "מחקר פיננסי מקיף מטיקר אחד, בעברית"
+      }
+    }
+  },
+  "keywords": [
+    "finance",
+    "stocks",
+    "research",
+    "ownership",
+    "shareholders",
+    "Hebrew"
+  ],
+  "name": "mp-analysis-2001",
+  "version": "1.2.0"
+}
