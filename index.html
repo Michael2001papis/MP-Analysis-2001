@@ -166,8 +166,6 @@
 ├─ plugin.json
 ├─ .gitignore
 ├─ index.html
-├─ .codex-plugin/
-│  └─ plugin.json
 └─ skills/
    └─ research-ticker/
       ├─ SKILL.md
@@ -187,21 +185,19 @@
 <a href="#file-1"><span>1</span> README.md</a>
 <a href="#file-2"><span>2</span> plugin.json</a>
 <a href="#file-3"><span>3</span> .gitignore</a>
-<a href="#file-4"><span>4</span> .codex-plugin/plugin.json</a>
-<a href="#file-5"><span>5</span> skills/research-ticker/SKILL.md</a>
-<a href="#file-6"><span>6</span> skills/research-ticker/agents/openai.yaml</a>
-<a href="#file-7"><span>7</span> skills/research-ticker/references/research-specification.md</a>
-<a href="#file-8"><span>8</span> skills/research-ticker/references/ownership-intelligence.md</a>
-<a href="#file-9"><span>9</span> skills/research-ticker/references/data-and-report-protocol.md</a>
-<a href="#file-10"><span>10</span> skills/research-ticker/references/advanced-research-and-self-audit.md</a>
-<a href="#file-11"><span>11</span> skills/research-ticker/references/source-verification-workflow.md</a>
-<a href="#file-12"><span>12</span> skills/research-ticker/references/system-identity-and-branding.md</a>
-
+<a href="#file-4"><span>4</span> skills/research-ticker/SKILL.md</a>
+<a href="#file-5"><span>5</span> skills/research-ticker/agents/openai.yaml</a>
+<a href="#file-6"><span>6</span> skills/research-ticker/references/research-specification.md</a>
+<a href="#file-7"><span>7</span> skills/research-ticker/references/ownership-intelligence.md</a>
+<a href="#file-8"><span>8</span> skills/research-ticker/references/data-and-report-protocol.md</a>
+<a href="#file-9"><span>9</span> skills/research-ticker/references/advanced-research-and-self-audit.md</a>
+<a href="#file-10"><span>10</span> skills/research-ticker/references/source-verification-workflow.md</a>
+<a href="#file-11"><span>11</span> skills/research-ticker/references/system-identity-and-branding.md</a>
     </nav>
   </section>
 
 <article id="file-1">
-<header><p class="kicker">קובץ 1 מתוך 12</p><h2>README.md</h2></header>
+<header><p class="kicker">קובץ 1 מתוך 11</p><h2>README.md</h2></header>
 <pre dir="ltr"># MP Analysis 2001
 
 Advanced Financial Research &amp; Market Intelligence
@@ -231,7 +227,6 @@ MP Analysis 2001 הוא תוסף מחקר. הזנת טיקר, קרן, מדד, מ
 | נתיב | תפקיד |
 |---|---|
 | `plugin.json` | מניפסט התוסף |
-| `.codex-plugin/plugin.json` | מניפסט Codex |
 | `skills/research-ticker/SKILL.md` | נקודת הכניסה למחקר |
 | `skills/research-ticker/references/` | מפרט הדוח, בעלות, אימות ומיתוג |
 
@@ -239,7 +234,7 @@ MP Analysis 2001 הוא תוסף מחקר. הזנת טיקר, קרן, מדד, מ
 </pre>
 </article>
 <article id="file-2">
-<header><p class="kicker">קובץ 2 מתוך 12</p><h2>plugin.json</h2></header>
+<header><p class="kicker">קובץ 2 מתוך 11</p><h2>plugin.json</h2></header>
 <pre dir="ltr">{
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "author": {
@@ -278,7 +273,7 @@ MP Analysis 2001 הוא תוסף מחקר. הזנת טיקר, קרן, מדד, מ
 </pre>
 </article>
 <article id="file-3">
-<header><p class="kicker">קובץ 3 מתוך 12</p><h2>.gitignore</h2></header>
+<header><p class="kicker">קובץ 3 מתוך 11</p><h2>.gitignore</h2></header>
 <pre dir="ltr">.DS_Store
 Thumbs.db
 Desktop.ini
@@ -288,42 +283,7 @@ Desktop.ini
 </pre>
 </article>
 <article id="file-4">
-<header><p class="kicker">קובץ 4 מתוך 12</p><h2>.codex-plugin/plugin.json</h2></header>
-<pre dir="ltr">{
-  "interface": {
-    "capabilities": [],
-    "category": "Finance",
-    "defaultPrompt": [
-      "NVDA",
-      "BTCUSD",
-      "EURUSD"
-    ],
-    "developerName": "Michael Papismedov",
-    "displayName": "MP Analysis 2001",
-    "longDescription": "MP Analysis 2001 | Advanced Financial Research &amp; Market Intelligence\nResearch. Analyze. Verify. Deliver.\nCreator: Michael Papismedov. Default language: Hebrew.\n\n\u05d4\u05d6\u05e0\u05ea \u05d8\u05d9\u05e7\u05e8 \u05de\u05e4\u05e2\u05d9\u05dc\u05d4 \u05de\u05d7\u05e7\u05e8 \u05de\u05e7\u05d9\u05e3 \u05d1\u05e2\u05d1\u05e8\u05d9\u05ea: \u05e0\u05ea\u05d5\u05e0\u05d9 \u05e9\u05d5\u05e7, \u05e4\u05d5\u05e0\u05d3\u05de\u05e0\u05d8\u05dc\u05d9, \u05ea\u05de\u05d7\u05d5\u05e8, \u05e0\u05d9\u05ea\u05d5\u05d7 \u05d8\u05db\u05e0\u05d9 \u05d5\u05d2\u05e8\u05e4\u05d9\u05dd \u05dc\u05e4\u05d9 \u05d4\u05e0\u05ea\u05d5\u05e0\u05d9\u05dd \u05d4\u05d6\u05de\u05d9\u05e0\u05d9\u05dd, \u05d7\u05d3\u05e9\u05d5\u05ea, \u05d0\u05e0\u05dc\u05d9\u05e1\u05d8\u05d9\u05dd, \u05ea\u05e8\u05d7\u05d9\u05e9\u05d9\u05dd \u05d5\u05e1\u05d9\u05db\u05d5\u05e0\u05d9\u05dd. \u05d1\u05d3\u05d5\u05d7\u05d5\u05ea \u05e2\u05dc \u05d7\u05d1\u05e8\u05d5\u05ea \u05e0\u05db\u05dc\u05dc\u05d9\u05dd \u05e2\u05d3 \u05d7\u05de\u05e9 \u05d4\u05e9\u05e7\u05e2\u05d5\u05ea \u05d4\u05d5\u05e0\u05d9\u05d5\u05ea \u05d1\u05d7\u05d1\u05e8\u05d5\u05ea \u05e6\u05d9\u05d1\u05d5\u05e8\u05d9\u05d5\u05ea, \u05e2\u05d3 \u05d7\u05de\u05d9\u05e9\u05d4 \u05d1\u05e2\u05dc\u05d9 \u05de\u05e0\u05d9\u05d5\u05ea \u05de\u05d0\u05d5\u05de\u05ea\u05d9\u05dd, \u05de\u05e4\u05ea \u05d0\u05d7\u05d6\u05e7\u05d5\u05ea, \u05d7\u05e9\u05d9\u05e4\u05d5\u05ea \u05d5\u05de\u05ea\u05d0\u05de\u05d9\u05dd. \u05de\u05d5\u05e6\u05d2\u05d9\u05dd \u05de\u05e7\u05d5\u05e8\u05d5\u05ea, \u05ea\u05d0\u05e8\u05d9\u05db\u05d9 \u05d3\u05d9\u05d5\u05d5\u05d7 \u05d5\u05de\u05d2\u05d1\u05dc\u05d5\u05ea. \u05d4\u05ea\u05d5\u05e1\u05e3 \u05de\u05e9\u05ea\u05de\u05e9 \u05d1\u05db\u05dc\u05d9 \u05d4\u05d7\u05d9\u05e4\u05d5\u05e9 \u05d5\u05d1\u05de\u05e7\u05d5\u05e8\u05d5\u05ea \u05d4\u05e0\u05ea\u05d5\u05e0\u05d9\u05dd \u05d4\u05d6\u05de\u05d9\u05e0\u05d9\u05dd \u05d1\u05e9\u05d9\u05d7\u05d4 \u05d5\u05d0\u05d9\u05e0\u05d5 \u05db\u05d5\u05dc\u05dc \u05d4\u05d6\u05e0\u05ea \u05e0\u05ea\u05d5\u05e0\u05d9 \u05de\u05e1\u05d7\u05e8 \u05e2\u05e6\u05de\u05d0\u05d9\u05ea.",
-    "shortDescription": "מחקר פיננסי מקיף מטיקר אחד, בעברית"
-  },
-  "name": "mp-analysis-2001",
-  "version": "1.2.0",
-  "description": "MP Analysis 2001 \u2014 Advanced Financial Research &amp; Market Intelligence. Ticker-triggered financial research in Hebrew, including ownership, corporate equity investments, shareholders, and verified source-based analysis.",
-  "author": {
-    "name": "Michael Papismedov",
-    "email": "dvnka2@gmail.com"
-  },
-  "keywords": [
-    "finance",
-    "stocks",
-    "research",
-    "ownership",
-    "shareholders",
-    "Hebrew"
-  ],
-  "skills": "./skills"
-}
-</pre>
-</article>
-<article id="file-5">
-<header><p class="kicker">קובץ 5 מתוך 12</p><h2>skills/research-ticker/SKILL.md</h2></header>
+<header><p class="kicker">קובץ 4 מתוך 11</p><h2>skills/research-ticker/SKILL.md</h2></header>
 <pre dir="ltr">---
 name: research-ticker
 description: &gt;-
@@ -473,8 +433,8 @@ Verify the official identity and required header metadata in addition to all
 existing research, cross-verification and self-audit checks before delivery.
 </pre>
 </article>
-<article id="file-6">
-<header><p class="kicker">קובץ 6 מתוך 12</p><h2>skills/research-ticker/agents/openai.yaml</h2></header>
+<article id="file-5">
+<header><p class="kicker">קובץ 5 מתוך 11</p><h2>skills/research-ticker/agents/openai.yaml</h2></header>
 <pre dir="ltr">interface:
   display_name: "MP Analysis 2001"
   short_description: "מחקר פיננסי מקיף מטיקר אחד, בעברית"
@@ -483,8 +443,8 @@ policy:
   allow_implicit_invocation: true
 </pre>
 </article>
-<article id="file-7">
-<header><p class="kicker">קובץ 7 מתוך 12</p><h2>skills/research-ticker/references/research-specification.md</h2></header>
+<article id="file-6">
+<header><p class="kicker">קובץ 6 מתוך 11</p><h2>skills/research-ticker/references/research-specification.md</h2></header>
 <pre dir="ltr"># Research specification contents
 
 - [1. ROLE AND OBJECTIVE](#1-role-and-objective)
@@ -972,8 +932,8 @@ All applicable research categories are enabled by default.
 
 If certain data cannot be retrieved, complete the remaining analysis and explicitly identify the missing information.</pre>
 </article>
-<article id="file-8">
-<header><p class="kicker">קובץ 8 מתוך 12</p><h2>skills/research-ticker/references/ownership-intelligence.md</h2></header>
+<article id="file-7">
+<header><p class="kicker">קובץ 7 מתוך 11</p><h2>skills/research-ticker/references/ownership-intelligence.md</h2></header>
 <pre dir="ltr">## Contents
 
 - [A. Corporate investments](#a-top-5-corporate-investments)
@@ -1079,8 +1039,8 @@ Include this entire section automatically in every applicable ticker research re
 Default output language: Hebrew.
 </pre>
 </article>
-<article id="file-9">
-<header><p class="kicker">קובץ 9 מתוך 12</p><h2>skills/research-ticker/references/data-and-report-protocol.md</h2></header>
+<article id="file-8">
+<header><p class="kicker">קובץ 8 מתוך 11</p><h2>skills/research-ticker/references/data-and-report-protocol.md</h2></header>
 <pre dir="ltr"># Data and report protocol
 
 ## Contents
@@ -1364,8 +1324,8 @@ claims, honest source counts and explicit coverage limits. Never infer that a
 narrow scope or a high source count means unsupported facts are verified.
 </pre>
 </article>
-<article id="file-10">
-<header><p class="kicker">קובץ 10 מתוך 12</p><h2>skills/research-ticker/references/advanced-research-and-self-audit.md</h2></header>
+<article id="file-9">
+<header><p class="kicker">קובץ 9 מתוך 11</p><h2>skills/research-ticker/references/advanced-research-and-self-audit.md</h2></header>
 <pre dir="ltr"># Section 23 contents
 
 - [A. Mandatory multi-source research](#a-mandatory-multi-source-research)
@@ -1607,8 +1567,8 @@ Accuracy, transparency and reliability take priority over speed.
 Default output language: Hebrew.
 </pre>
 </article>
-<article id="file-11">
-<header><p class="kicker">קובץ 11 מתוך 12</p><h2>skills/research-ticker/references/source-verification-workflow.md</h2></header>
+<article id="file-10">
+<header><p class="kicker">קובץ 10 מתוך 11</p><h2>skills/research-ticker/references/source-verification-workflow.md</h2></header>
 <pre dir="ltr"># Multi-source research execution and quality control
 
 ## Contents
@@ -1846,8 +1806,8 @@ the corrected value/claim and evidence, and revise affected conclusions and the
 quality summary. Preserve transparency about which earlier conclusion changed.
 </pre>
 </article>
-<article id="file-12">
-<header><p class="kicker">קובץ 12 מתוך 12</p><h2>skills/research-ticker/references/system-identity-and-branding.md</h2></header>
+<article id="file-11">
+<header><p class="kicker">קובץ 11 מתוך 11</p><h2>skills/research-ticker/references/system-identity-and-branding.md</h2></header>
 <pre dir="ltr">### 26. SYSTEM IDENTITY, NAME AND BRANDING
 
 **Official System Name:** MP Analysis 2001

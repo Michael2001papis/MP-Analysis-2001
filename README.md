@@ -27,7 +27,6 @@ MP Analysis 2001 הוא תוסף מחקר. הזנת טיקר, קרן, מדד, מ
 | נתיב | תפקיד |
 |---|---|
 | `plugin.json` | מניפסט התוסף |
-| `.codex-plugin/plugin.json` | מניפסט Codex |
 | `skills/research-ticker/SKILL.md` | נקודת הכניסה למחקר |
 | `skills/research-ticker/references/` | מפרט הדוח, בעלות, אימות ומיתוג |
 
